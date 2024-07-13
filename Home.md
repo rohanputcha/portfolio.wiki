@@ -2,7 +2,7 @@ Welcome to the portfolio wiki! Currently, this wiki is used to document version 
 
 # Version History
 
-## 1.0.1 (current)
+## 0.0.1 (current)
 
 Fully operational portfolio from 2023 summer.
 
