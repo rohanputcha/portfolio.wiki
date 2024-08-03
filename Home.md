@@ -2,7 +2,12 @@ Welcome to the portfolio wiki! Currently, this wiki is used to document version 
 
 # Version History
 
-## 0.0.1 (current)
+## 0.1.2 (current)
+
+* Bug fixes to remove React warnings
+* Added a new project from 2024 summer
+
+## 0.1.1
 
 Fully operational portfolio from 2023 summer.
 
