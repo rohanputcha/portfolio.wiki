@@ -2,7 +2,11 @@ Welcome to the portfolio wiki! Currently, this wiki is used to document version 
 
 # Version History
 
-## 0.1.2 (current)
+## 0.1.3 (current)
+
+* Added analytic tagging with Google Analytics for Navbar and modal boxes.
+
+## 0.1.2
 
 * Bug fixes to remove React warnings
 * Added a new project from 2024 summer
